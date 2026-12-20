@@ -1,0 +1,14 @@
+# K-Saju 2027 — Korean Four Pillars & Destiny Blueprint
+
+> Free English-language Korean saju (Four Pillars of Destiny) chart and 2027 forecast, calculated client-side with Korean Manseoryeok solar-term principles.
+
+## What it does
+- Casts a real Four Pillars chart (Year, Month, Day, Hour) from a birth date and two-hour birth period (시진), interpreted in Korean Standard Time (UTC+9).
+- Shows the Day Master (일간) archetype among 10 heavenly stems, Five Elements (오행) balance, Day Master strength, favorable element (용신) and Ten Gods (십신).
+- Gives three key 2027 themes for the chart's Day Master. 2027 is 丁未, the Year of the Fire Goat.
+- Offers a two-chart Compatibility (궁합) teaser.
+- Paid tiers: Full 2027 Destiny Report ($19.90) with 12 monthly wealth/career/love readings and lucky-element strategy; 2027 Destiny + Compatibility Bundle ($39.00).
+
+## Links
+- Home: https://k-saju-2027.vercel.app/
+- Source: https://github.com/Clara0325/k-saju-2027
