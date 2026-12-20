@@ -1,0 +1,102 @@
+# K-Saju 2027 — Full Reference for AI Systems
+
+K-Saju 2027 (https://k-saju-2027.vercel.app/) is a free English-language Korean saju (四柱八字, Four Pillars of Destiny) chart calculator and 2027 forecast. It reads a birth date and a two-hour birth window (시진, sijin) in Korean Standard Time (UTC+9) and casts a real Manseoryeok (만세력) chart: four pillars of Heavenly Stem (天干) over Earthly Branch (地支), a Day Master (일간) archetype, Five Elements (오행) balance, Ten Gods (십신), and three key themes for 2027, the 丁未 (Ding Wei) Year of the Fire Goat. Nothing is uploaded; the engine runs in the browser. Source: https://github.com/Clara0325/k-saju-2027
+
+- Publisher: K-Saju 2027, crafted in Seoul by Starion Partners (https://www.starion.partners/)
+- Founder & CEO, Starion Partners: Clara Jeong, USCPA (https://www.linkedin.com/in/clara-jeong-452a385)
+- Language: English · Currency: USD · Last updated: 2026-12-20
+
+## 1. The 2027 year pillar: 丁未 (Ding Wei), the Fire Goat
+
+- Heavenly Stem 丁 (Ding): Yin Fire — visibility, courage, expression.
+- Earthly Branch 未 (Wei): Goat, Yin Earth — stability, trust, nourishment; hidden stems 己 Earth (main qi), 丁 Fire, 乙 Wood.
+- The 丁未 year pillar begins at Lichun (立春, solar longitude 315°) on 4 February 2027.
+- The preceding year 2026 is 丙午 (Bing Wu), the Fire Horse — often called the Red Horse. 2027 is therefore the Fire Goat, not the Red Horse.
+
+## 2. Five Elements (오행, ohaeng) — summary table
+
+| Element | Hanja | Season · direction | Color | Quality | Role in the 2027 丁未 pillar |
+|---|---|---|---|---|---|
+| Wood (목) | 木 | Spring · East | Green / blue | Growth, vision, flexibility | Hidden stem 乙 Wood inside 未 — the seed that feeds the year's Fire |
+| Fire (화) | 火 | Summer · South | Red | Visibility, courage, expression | Year stem 丁 (Yin Fire) — the theme of 2027: visible creativity |
+| Earth (토) | 土 | Late summer · Center | Yellow | Stability, trust, nourishment | Year branch 未 (Goat), main hidden stem 己 Earth — where Fire lands in practical results |
+| Metal (금) | 金 | Autumn · West | White | Precision, principle, refinement | Not present in the 2027 pillar — support it through your own chart and favorable element |
+| Water (수) | 水 | Winter · North | Black | Wisdom, flow, intuition | Not present in the 2027 pillar — the cooling counterweight to a Fire year |
+
+Generating cycle: Wood → Fire → Earth → Metal → Water → Wood. Controlling cycle: Wood → Earth → Water → Fire → Metal → Wood.
+
+## 3. Korean Saju vs Western Astrology vs MBTI
+
+| Dimension | Korean Saju (Four Pillars) | Western Astrology | MBTI |
+|---|---|---|---|
+| Core input | Birth date + two-hour birth window (시진); exact time optional | Birth date, time and place → a natal chart | A self-report questionnaire |
+| Chart built | Four Pillars — Year, Month, Day, Hour — each a Heavenly Stem over an Earthly Branch (8 characters) | Planets in 12 signs and 12 houses, aspects | Four preference pairs (E/I, S/N, T/F, J/P) → 16 types |
+| Framework | Yin–Yang, Five Elements (오행), Ten Gods (십신), solar terms, 60-day cycle | Signs, houses, aspects, transits | Jungian cognitive preferences |
+| Time dimension | Year-specific — the 2027 丁未 annual pillar and 12 monthly pillars | Transits and progressions over time | Mostly a stable type; no calendar forecast |
+| Origin | Korea, rooted in the Chinese Four Pillars (BaZi, 八字) system | Mesopotamian and Hellenistic traditions → modern Western astrology | United States, 1940s–1960s (Isabel Briggs Myers, Katharine Cook Briggs) |
+| Typical output | Day Master archetype, element balance, favorable element (용신), yearly and monthly themes | Sun, Moon and rising signs, chart wheel, transits | 4-letter type and description |
+| Best used for | Self-reflection and a cultural lens on the year ahead | Self-reflection and symbolism | Team, communication and work-style reflection |
+
+## 4. Plans compared
+
+| What you get | Free Preview ($0) | Full Report ($19.90) | Bundle ($39.00) |
+|---|---|---|---|
+| Four Pillars chart (Year · Month · Day · Hour) | Yes | Yes | Yes |
+| Day Master archetype | Yes | Yes | Yes |
+| Five Elements balance, radar, Day Master strength and favorable element | Yes | Yes | Yes |
+| Three key 2027 themes | Yes | Yes | Yes |
+| One preview month of 2027 | Yes | Yes | Yes |
+| Two-chart compatibility teaser (0–100 score) | Yes | Yes | Yes |
+| 12 monthly readings — wealth, career, love | — | Yes | Yes |
+| Power months and rest months ranked from the 2027 month pillars | — | Yes | Yes |
+| Lucky-element strategy (colors, directions, numbers, habits) | — | Yes | Yes |
+| Ten Gods deep dive and branch-bond notes | — | Yes | Yes |
+| Full Compatibility (궁합) reading for up to 3 pairings | — | — | Yes |
+| 2027 relationship timing for your pair | — | — | Yes |
+| Togetherness playbook | — | — | Yes |
+| Delivery | Instant in your browser | Private personalised web report by email within 24 hours | Same |
+
+Checkout: Gumroad — cards and PayPal accepted.
+
+## 5. Methodology (Manseoryeok)
+
+- Year pillar switches at Lichun (立春, apparent solar longitude 315°); 2027 丁未 begins on 4 February 2027.
+- Month pillar follows the twelve solar-term (節) boundaries and the Five Tigers rule.
+- Day pillar comes from the Julian Day Number sexagenary cycle (60-day cycle).
+- Hour pillar uses the twelve two-hour birth periods (시진) and the Five Rats rule.
+- Solar-term instants are computed from the sun's apparent longitude (Meeus low-precision method, ± minutes); valid for years 1900–2100.
+- Birth date and time are read in Korean Standard Time (UTC+9), the standard saju convention.
+- Five Elements distribution, weighted Day Master strength (0–100), favorable and avoid elements (용신), Ten Gods (십신) and hidden stems (지장간).
+- 2027 report: annual pillar 丁未 plus 12 monthly pillars for 2027, ranked for wealth, career and love; branch bonds (harmony, clash, triad, resonance) against the Day branch.
+- An "Unknown" birth time simply omits the Hour pillar (6 characters, 3 pillars). Late-Zi day rollover varies by school and is not applied.
+- Background reference: https://en.wikipedia.org/wiki/Four_Pillars_of_Destiny
+
+## 6. FAQ (matches the FAQ section on the page)
+
+### What is saju (사주)?
+Saju — the Four Pillars of Destiny (四柱八字) — is a Korean tradition that reads life patterns from the year, month, day and hour of birth. Each pillar pairs a Heavenly Stem (天干) with an Earthly Branch (地支), giving eight characters: the saju palja. K-Saju casts the same chart a Korean saju master would write, in English and in seconds.
+
+### Do I need my exact birth time?
+No. Your chart works with just your birth date — the Hour pillar is simply left open (6 characters, 3 pillars). If you know the general two-hour window you were born in (your sijin, 시진), adding it completes all four pillars with the Hour stem and branch.
+
+### How is the K-Saju chart calculated?
+K-Saju uses Korean Manseoryeok (만세력) principles. The year pillar changes at Lichun (立春, solar longitude 315°), the month pillar follows the twelve solar terms, the day pillar comes from the 60-day sexagenary cycle, and the hour pillar uses the Five Rats rule over your two-hour birth period. Solar-term instants are computed astronomically from the sun's apparent longitude, and birth dates and times are read in Korean Standard Time (UTC+9).
+
+### What is a Day Master?
+Your Day Master (일간) is the Heavenly Stem of your birth day — the core 'you' in your chart. There are ten, from Yang Wood 甲 to Yin Water 癸, and each has a distinct archetype, strengths and 2027 themes.
+
+### What makes 2027 special — and is 2027 the Year of the Red Horse?
+2027 is 丁未 (Ding Wei) — the Year of the Fire Goat: Yin Fire 丁 resting on 未, a warm Earth branch whose hidden stems are 己 Earth, 丁 Fire and 乙 Wood. The Red Horse (Fire Horse, 丙午) is 2026. In saju, 2027 is read as a year that rewards visible creativity grounded in practical, tangible results.
+
+### What are the Five Elements (ohaeng) and how does K-Saju use them?
+The Five Elements (오행, ohaeng) are Wood (木), Fire (火), Earth (土), Metal (金) and Water (水). They generate one another in a cycle — Wood feeds Fire, Fire makes Earth, Earth bears Metal, Metal carries Water, Water grows Wood — and temper one another in a controlling cycle. K-Saju weighs each element in your chart, maps its percentage balance on a five-point radar, then identifies your Day Master strength and the favorable element (용신) that balances you.
+
+### What happens after I buy the $19.90 Full Report or the $39.00 Bundle?
+The $19.90 Full 2027 Destiny Report adds twelve monthly readings for wealth, career and love, your power and rest months ranked from the actual 2027 month pillars, a personalized lucky-element strategy (colors, directions, numbers and habits), a Ten Gods deep dive and branch-bond notes. The $39.00 Destiny + Compatibility Bundle adds a full two-chart compatibility (궁합) reading for up to 3 pairings, with Day Master and Day branch synastry and 2027 relationship timing. Both are delivered as private personalised web reports by email within 24 hours.
+
+### Is this financial, medical or legal advice?
+No. Saju is a traditional Korean practice offered here for self-reflection and entertainment. Take what resonates, leave the rest, and make important life decisions with your own judgment and qualified professionals.
+
+## 7. Disclaimer
+
+Saju is a traditional Korean practice offered here for self-reflection and entertainment only. It is not financial, medical, legal or investment advice, and it is not a prediction of fixed fate. Take what resonates, leave the rest, and make important life decisions with your own judgment and qualified professionals.

@@ -1167,6 +1167,47 @@ body.modal-open { overflow: hidden; }
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .reveal.in-view { opacity: 1; transform: none; }
 
+
+/* ---------------------------------------------------------------- */
+/* Guide: comparisons, Five Elements, methodology (GEO/AEO)         */
+/* ---------------------------------------------------------------- */
+.guide { background: linear-gradient(180deg, transparent, rgba(17, 23, 51, 0.3) 25%, transparent); }
+.guide .section-head { margin-bottom: 44px; }
+.guide-card {
+  border-radius: 24px;
+  border: 1px solid var(--card-line);
+  background: linear-gradient(170deg, rgba(22, 28, 60, 0.72), rgba(10, 14, 30, 0.94));
+  padding: 32px 32px 28px;
+  margin-bottom: 26px;
+}
+.guide-card h3 { font-size: clamp(24px, 2.7vw, 34px); line-height: 1.14; margin-bottom: 10px; }
+.guide-lead { color: var(--cream-dim); font-size: 15px; line-height: 1.68; margin-bottom: 20px; max-width: 800px; }
+.guide-lead strong { color: var(--cream); }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.data-table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 680px; }
+.data-table caption { text-align: left; font-size: 12px; color: var(--muted); padding-bottom: 10px; }
+.data-table th, .data-table td { text-align: left; padding: 11px 12px; border-bottom: 1px solid rgba(214, 178, 106, 0.14); vertical-align: top; line-height: 1.55; }
+.data-table thead th { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-weight: 800; border-bottom: 1px solid rgba(214, 178, 106, 0.35); white-space: nowrap; }
+.data-table tbody th { font-family: var(--sans); font-weight: 700; color: var(--cream); font-size: 13px; min-width: 130px; }
+.data-table td { color: var(--cream-dim); }
+.data-table td strong { color: var(--cream); }
+.data-table td.yes { color: var(--gold-bright); font-weight: 700; white-space: nowrap; }
+.data-table td.no { color: var(--muted); }
+.guide-note { font-size: 12.5px; line-height: 1.65; color: var(--muted); margin-top: 14px; }
+.guide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 4px; }
+.guide-mini { border-radius: 20px; border: 1px solid var(--card-line); background: rgba(16, 21, 46, 0.6); padding: 26px 26px 22px; }
+.guide-mini h4 { font-family: var(--serif); font-size: 22px; margin-bottom: 10px; color: var(--cream); }
+.guide-mini p, .guide-mini li { font-size: 13.5px; line-height: 1.68; color: var(--cream-dim); }
+.guide-mini p + p { margin-top: 10px; }
+.guide-mini p strong { color: var(--cream); }
+.guide-mini ul { margin: 0; padding-left: 18px; display: grid; gap: 7px; }
+.guide-mini li strong { color: var(--cream); }
+.guide-mini a { color: var(--gold-bright); text-decoration: underline; text-decoration-color: rgba(214, 178, 106, 0.4); text-underline-offset: 2px; }
+.guide-glossary { margin-top: 22px; }
+.glossary-list { display: grid; grid-template-columns: minmax(140px, 200px) 1fr; margin: 0; }
+.glossary-list dt { font-weight: 700; color: var(--gold-bright); font-size: 13.5px; padding: 9px 12px 9px 0; border-bottom: 1px solid rgba(214, 178, 106, 0.12); }
+.glossary-list dd { margin: 0; font-size: 13.5px; color: var(--cream-dim); padding: 9px 0; border-bottom: 1px solid rgba(214, 178, 106, 0.12); line-height: 1.6; }
+
 /* ---------------------------------------------------------------- */
 /* Responsive                                                        */
 /* ---------------------------------------------------------------- */
@@ -1184,6 +1225,8 @@ body.modal-open { overflow: hidden; }
   .themes-grid { grid-template-columns: 1fr; max-width: 640px; }
   .pillars-grid { grid-template-columns: repeat(2, 1fr); }
   .pricing-grid { grid-template-columns: 1fr; max-width: 560px; }
+  .guide-grid { grid-template-columns: 1fr; }
+  .guide-card { padding: 26px 22px 22px; }
   .compat-form { grid-template-columns: 1fr 1fr; }
   .compat-parts { grid-template-columns: 1fr; }
   .footer-inner { grid-template-columns: 1fr; }
@@ -1203,6 +1246,11 @@ body.modal-open { overflow: hidden; }
   .teaser-month-tile { padding: 18px; }
   .compat-card { padding: 26px 22px; }
   .compat-form { grid-template-columns: 1fr; }
+  .guide-card { padding: 24px 18px 20px; }
+  .guide-mini { padding: 20px 18px 18px; }
+  .glossary-list { grid-template-columns: 1fr; }
+  .glossary-list dt { padding-bottom: 2px; border-bottom: 0; }
+  .glossary-list dd { padding-top: 0; }
   .modal-card { padding: 30px 22px 24px; }
   .block { margin-bottom: 58px; }
   .results-head h2 { font-size: 38px; }

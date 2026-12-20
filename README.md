@@ -16,7 +16,7 @@ Enter a birth date and two-hour birth period → get a real Manseoryeok chart, D
 | Free result | Four Pillars chart cards — Day Master archetype (10 stems, e.g. *Yang Fire — The Radiant Pioneer*), elements summary, three 2027 key themes, one free preview month |
 | Compatibility teaser | Second chart → free 0–100 compatibility score (Day Master relation + Day branch harmony + element exchange) |
 | Paid upsell | $19.90 Full 2027 Destiny Report · $39.00 Destiny + Compatibility Bundle. Buttons use `CHECKOUT_URL_SINGLE` / `CHECKOUT_URL_BUNDLE`; while empty they open a clean **Email Checkout / Notify** modal |
-| Design | Deep indigo / charcoal, warm gold & hanji cream, mobile-first, SEO meta + OpenGraph + Twitter card + JSON-LD (WebApplication, FAQPage), sitemap, robots.txt, llms.txt |
+| Design | Deep indigo / charcoal, warm gold & hanji cream, mobile-first, SEO/GEO meta + OpenGraph + Twitter card + JSON-LD (WebSite, Organization, Person, WebApplication, HowTo, BreadcrumbList, FAQPage), comparison tables & methodology guide, sitemap, robots.txt, llms.txt, llms-full.txt |
 
 ## Connect payments (1 minute)
 
@@ -40,7 +40,7 @@ js/config.js          CHECKOUT_URL_SINGLE, CHECKOUT_URL_BUNDLE, LEAD_ENDPOINT
 js/saju-engine.js     Manseoryeok calendar math + content library (archetypes, 2027 report, compatibility)
 js/app.js             UI rendering, radar chart, modal/lead capture, compatibility teaser
 assets/               og-image.png (1200×630), favicon.svg, apple-touch-icon.png
-robots.txt · sitemap.xml · llms.txt · vercel.json
+robots.txt · sitemap.xml · llms.txt · llms-full.txt · vercel.json
 ```
 
 ## Engine notes
