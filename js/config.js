@@ -11,10 +11,10 @@
    ========================================================================== */
 
 /* $19.90 — Full 2027 Destiny Report */
-var CHECKOUT_URL_SINGLE = "";
+var CHECKOUT_URL_SINGLE = "https://yukyong.gumroad.com/l/ksaju-2027-full-report?wanted=true";
 
 /* $39.00 — 2027 Destiny + Compatibility (궁합) Bundle */
-var CHECKOUT_URL_BUNDLE = "";
+var CHECKOUT_URL_BUNDLE = "https://yukyong.gumroad.com/l/ksaju-2027-destiny-compatibility-bundle?wanted=true";
 
 /* Optional: Formspree / Google Apps Script URL to receive "notify me" emails
    while checkout links are still empty. Leave "" to store leads in the
