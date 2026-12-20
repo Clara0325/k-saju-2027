@@ -546,6 +546,7 @@ em { font-style: italic; }
 /* ---------------------------------------------------------------- */
 .results {
   padding-top: 70px;
+  padding-bottom: 46px;
   border-top: 1px solid rgba(214, 178, 106, 0.12);
   background: linear-gradient(180deg, rgba(12, 17, 38, 0.5), transparent 30%);
 }
@@ -571,6 +572,7 @@ em { font-style: italic; }
 .meta-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); display: inline-block; }
 
 .block { margin-bottom: 76px; }
+.results .block:last-child { margin-bottom: 0; }
 .block-head { max-width: 800px; margin-bottom: 26px; }
 .block-head h3 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; margin-bottom: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .block-num {
@@ -769,7 +771,7 @@ em { font-style: italic; }
 .el-val { font-size: 13.5px; font-weight: 800; color: var(--gold-bright); }
 .el-val small { font-weight: 500; color: var(--muted); margin-left: 3px; }
 .el-bar { height: 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; }
-.el-bar i { display: block; height: 100%; border-radius: 999px; min-width: 4px; transition: width 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.el-bar i { display: block; height: 100%; border-radius: 999px; transition: width 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .element-summary {
   margin-top: 20px;
   padding-left: 14px;
@@ -962,9 +964,14 @@ em { font-style: italic; }
 /* Pricing                                                           */
 /* ---------------------------------------------------------------- */
 .pricing {
+  padding-top: 54px;
   background:
     radial-gradient(800px 480px at 50% 0%, rgba(214, 178, 106, 0.09), transparent 70%),
     linear-gradient(180deg, transparent, rgba(15, 20, 46, 0.4) 30%, transparent);
+}
+.theme-num, .step-num, .block-num, .price-tag, .modal-price, .core-year, .compat-ring span, .tm-score-val, .el-val, .strength-value {
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
 }
 .pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 960px; margin: 0 auto; }
 .price-card {

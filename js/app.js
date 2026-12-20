@@ -85,19 +85,21 @@
     setupReveal();
   }
 
-  function populateHourSelects() {
-    var optionsHtml = '<option value="unknown">Unknown — I only know my date</option>' +
+  function fillHourSelect(selectEl, unknownLabel) {
+    selectEl.innerHTML = '<option value="unknown">' + esc(unknownLabel) + '</option>' +
       E.HOUR_SLOTS.map(function (h) {
         return '<option value="' + h.branch + '">' + esc(h.label) + ' · ' + esc(h.time) + '</option>';
       }).join('');
-    $('#birth-hour').innerHTML = optionsHtml;
-    $('#birth-hour').value = 'unknown';
+    selectEl.value = 'unknown';
+  }
 
-    var compatHtml = '<option value="unknown">Unknown — date only</option>' + E.HOUR_SLOTS.map(function (h) {
-      return '<option value="' + h.branch + '">' + esc(h.label) + ' · ' + esc(h.time) + '</option>';
-    }).join('');
-    $('#compat-hour').innerHTML = compatHtml;
-    $('#compat-hour').value = 'unknown';
+  function populateHourSelects() {
+    fillHourSelect($('#birth-hour'), 'Unknown — I only know my date');
+    fillHourSelect($('#compat-hour'), 'Unknown — date only');
+  }
+
+  function resetCompatHourSelect() {
+    fillHourSelect($('#compat-hour'), 'Unknown — date only');
   }
 
   function restoreProfile() {
@@ -272,7 +274,7 @@
     $('#compat-result').innerHTML = '';
     $('#compat-error').hidden = true;
     $('#compat-form').reset();
-    populateHourSelects();
+    resetCompatHourSelect();
 
     activateReveals($('#results'));
   }
